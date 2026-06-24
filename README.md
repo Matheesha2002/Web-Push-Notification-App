@@ -1,17 +1,15 @@
-# web_push_notify_app
+# Web Push Notify App
 
-A new Flutter project.
+Web Push Notify App is a Flutter web application that demonstrates browser push notifications using Firebase Cloud Messaging.  
+The app requests notification permission, displays the FCM token, receives foreground notifications, and saves button-triggered notification messages to Firebase Firestore.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter Web application
+- Firebase Cloud Messaging integration
+- Browser notification permission request
+- Display FCM token
+- Receive foreground push notifications
+- Button click notification
+- Save notification message data to Firebase Firestore
+- Simple and clean UI
